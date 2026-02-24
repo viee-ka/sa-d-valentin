@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pour Saïd ❤️</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9ecf, #ffcce6);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: white;
+            font-size: 30px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            margin: 15px;
+        }
+
+        #yes {
+            background-color: #ff3399;
+            color: white;
+        }
+
+        #no {
+            background-color: gray;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Saïd 💕</h1>
+    <h1>Veux-tu être mon Valentin ? 💘</h1>
+
+    <button id="yes" onclick="accepted()">Ouiiiii 😍</button>
+    <button id="no" onmouseover="moveButton()">Non 😏</button>
+
+    <script>
+        function accepted() {
+            document.body.innerHTML = "<h1>Yaaay 😍❤️ Je suis la plus heureuse ! Je t’aime fort Saïd 💖</h1>";
+        }
+
+        function moveButton() {
+            var button = document.getElementById("no");
+            var x = Math.random() * (window.innerWidth - 100);
+            var y = Math.random() * (window.innerHeight - 50);
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
